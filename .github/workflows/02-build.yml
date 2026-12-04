@@ -2718,6 +2718,13 @@ jobs:
           path: artifacts
           pattern: "{zed-*,l10n-patch}"
 
+      - name: 校验 macOS 产物
+        if: ${{ needs.versioning.outputs.run_macos == 'true' }}
+        run: |
+          # 构建被 runner 容量取消时 needs.*.result 仍是 success，只能查产物本身
+          ls artifacts/zed-macos/*.dmg >/dev/null 2>&1 || {
+            echo "::error::缺少 macOS DMG 产物，拒绝发布不完整的 Release"; exit 1; }
+
       - name: 整理文件与生成 Hash
         run: |
           mkdir release-dist
