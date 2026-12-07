@@ -35166,6 +35166,16 @@
         },
         {
             "file": "zed/crates/agent_ui/src/completion_provider.rs",
+            "original": "/external",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/agent_ui/src/completion_provider.rs",
+            "original": "/external/match.txt",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/agent_ui/src/completion_provider.rs",
             "original": "/help",
             "reason": "rule:path"
         },
@@ -35183,6 +35193,11 @@
             "file": "zed/crates/agent_ui/src/completion_provider.rs",
             "original": "/help arg1 arg2",
             "reason": "ai:test_assertion"
+        },
+        {
+            "file": "zed/crates/agent_ui/src/completion_provider.rs",
+            "original": "/hidden",
+            "reason": "rule:path"
         },
         {
             "file": "zed/crates/agent_ui/src/completion_provider.rs",
@@ -35632,6 +35647,11 @@
         {
             "file": "zed/crates/agent_ui/src/completion_provider.rs",
             "original": "main.rs",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/agent_ui/src/completion_provider.rs",
+            "original": "match.txt",
             "reason": "rule:path"
         },
         {
@@ -36811,6 +36831,11 @@
         },
         {
             "file": "zed/crates/agent_ui/src/conversation_view.rs",
+            "original": "dev.zed.Zed",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/agent_ui/src/conversation_view.rs",
             "original": "diff",
             "reason": "ai:api_identifier"
         },
@@ -36967,6 +36992,16 @@
         {
             "file": "zed/crates/agent_ui/src/conversation_view.rs",
             "original": "floating-permission-tool",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/agent_ui/src/conversation_view.rs",
+            "original": "floating-terminal",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/agent_ui/src/conversation_view.rs",
+            "original": "floating-terminal-tool-call-body",
             "reason": "rule:identifier"
         },
         {
@@ -37672,6 +37707,11 @@
         {
             "file": "zed/crates/agent_ui/src/conversation_view.rs",
             "original": "retry-agent-launch",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/agent_ui/src/conversation_view.rs",
+            "original": "retry-read",
             "reason": "rule:identifier"
         },
         {
@@ -40316,6 +40356,11 @@
         },
         {
             "file": "zed/crates/agent_ui/src/conversation_view/thread_view.rs",
+            "original": "floating-terminal-tool-call-body",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/agent_ui/src/conversation_view/thread_view.rs",
             "original": "floating-tool-call-body",
             "reason": "rule:identifier"
         },
@@ -40642,6 +40687,11 @@
         {
             "file": "zed/crates/agent_ui/src/conversation_view/thread_view.rs",
             "original": "main.rs:4294967296",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/agent_ui/src/conversation_view/thread_view.rs",
+            "original": "manage_subscription",
             "reason": "rule:identifier"
         },
         {
@@ -43905,6 +43955,16 @@
             "reason": "ai:serialization"
         },
         {
+            "file": "zed/crates/agent_ui/src/system_notifications.rs",
+            "original": "",
+            "reason": "rule:empty_string"
+        },
+        {
+            "file": "zed/crates/agent_ui/src/system_notifications.rs",
+            "original": "dev.zed.Zed",
+            "reason": "rule:identifier"
+        },
+        {
             "file": "zed/crates/agent_ui/src/terminal_codegen.rs",
             "original": "Assistant Responded",
             "reason": "ai:telemetry"
@@ -45687,6 +45747,11 @@
         {
             "file": "zed/crates/ai_onboarding/src/ai_onboarding.rs",
             "original": "dismiss_onboarding",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/ai_onboarding/src/ai_onboarding.rs",
+            "original": "manage_subscription",
             "reason": "rule:identifier"
         },
         {
@@ -53536,6 +53601,16 @@
         },
         {
             "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
+            "original": "after-retry",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
+            "original": "after-second-retry",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
             "original": "alpha",
             "reason": "ai:code_snippet"
         },
@@ -53761,6 +53836,16 @@
         },
         {
             "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
+            "original": "indexing-again",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
+            "original": "indexing-before-join",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
             "original": "keyword",
             "reason": "ai:code_snippet"
         },
@@ -53801,6 +53886,11 @@
         },
         {
             "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
+            "original": "loading-before-join",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
             "original": "macos",
             "reason": "ai:code_snippet"
         },
@@ -53826,6 +53916,11 @@
         },
         {
             "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
+            "original": "no-call-hierarchy",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
             "original": "ns::Widget",
             "reason": "ai:code_snippet"
         },
@@ -53833,6 +53928,16 @@
             "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
             "original": "other",
             "reason": "ai:test_assertion"
+        },
+        {
+            "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
+            "original": "other-indexing",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
+            "original": "own-request",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
@@ -53853,6 +53958,11 @@
             "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
             "original": "rs",
             "reason": "ai:code_snippet"
+        },
+        {
+            "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
+            "original": "short-task",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/call_hierarchy/src/call_hierarchy.rs",
@@ -55931,6 +56041,16 @@
         },
         {
             "file": "zed/crates/cloud_api_types/src/plan.rs",
+            "original": "delta_pay_as_you_go",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/cloud_api_types/src/plan.rs",
+            "original": "delta_trial",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/cloud_api_types/src/plan.rs",
             "original": "plan_v3",
             "reason": "rule:identifier"
         },
@@ -56713,6 +56833,11 @@
             "file": "zed/crates/collab/src/db/queries/projects.rs",
             "original": "[]",
             "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/collab/src/db/queries/projects.rs",
+            "original": "test-support",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/collab/src/db/queries/users.rs",
@@ -58916,8 +59041,18 @@
         },
         {
             "file": "zed/crates/collab/tests/integration/db_tests/db_tests.rs",
+            "original": "{",
+            "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/collab/tests/integration/db_tests/db_tests.rs",
             "original": "{github_login}@example.com",
             "reason": "ai:test_assertion"
+        },
+        {
+            "file": "zed/crates/collab/tests/integration/db_tests/db_tests.rs",
+            "original": "{}",
+            "reason": "rule:punctuation"
         },
         {
             "file": "zed/crates/collab/tests/integration/db_tests/extension_tests.rs",
@@ -63446,6 +63581,11 @@
         },
         {
             "file": "zed/crates/collab/tests/integration/remote_editing_collaboration_tests.rs",
+            "original": "--",
+            "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/collab/tests/integration/remote_editing_collaboration_tests.rs",
             "original": "...",
             "reason": "rule:punctuation"
         },
@@ -63546,6 +63686,11 @@
         },
         {
             "file": "zed/crates/collab/tests/integration/remote_editing_collaboration_tests.rs",
+            "original": "1234",
+            "reason": "rule:numeric"
+        },
+        {
+            "file": "zed/crates/collab/tests/integration/remote_editing_collaboration_tests.rs",
             "original": ":[",
             "reason": "rule:punctuation"
         },
@@ -63553,6 +63698,11 @@
             "file": "zed/crates/collab/tests/integration/remote_editing_collaboration_tests.rs",
             "original": ":{",
             "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/collab/tests/integration/remote_editing_collaboration_tests.rs",
+            "original": "ADAPTER_TEST",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/collab/tests/integration/remote_editing_collaboration_tests.rs",
@@ -63713,6 +63863,11 @@
             "file": "zed/crates/collab/tests/integration/remote_editing_collaboration_tests.rs",
             "original": "mock",
             "reason": "ai:test_assertion"
+        },
+        {
+            "file": "zed/crates/collab/tests/integration/remote_editing_collaboration_tests.rs",
+            "original": "mock-remote-server",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/collab/tests/integration/remote_editing_collaboration_tests.rs",
@@ -69491,6 +69646,11 @@
         },
         {
             "file": "zed/crates/dap/src/transport.rs",
+            "original": "\\n",
+            "reason": "rule:escape_sequence"
+        },
+        {
+            "file": "zed/crates/dap/src/transport.rs",
             "original": "\\r\\n",
             "reason": "rule:escape_sequence"
         },
@@ -71771,6 +71931,11 @@
         },
         {
             "file": "zed/crates/db/src/db.rs",
+            "original": "newer_version_tests",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/db/src/db.rs",
             "original": "test-db-{}",
             "reason": "ai:format_spec"
         },
@@ -73733,6 +73898,11 @@
             "file": "zed/crates/debugger_ui/src/tests/debugger_panel.rs",
             "original": "fake-adapter",
             "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/debugger_ui/src/tests/debugger_panel.rs",
+            "original": "index.html",
+            "reason": "rule:path"
         },
         {
             "file": "zed/crates/debugger_ui/src/tests/debugger_panel.rs",
@@ -76046,6 +76216,11 @@
         },
         {
             "file": "zed/crates/dev_container/src/devcontainer_json.rs",
+            "original": "0",
+            "reason": "rule:numeric"
+        },
+        {
+            "file": "zed/crates/dev_container/src/devcontainer_json.rs",
             "original": "3000",
             "reason": "rule:numeric"
         },
@@ -76581,6 +76756,11 @@
         },
         {
             "file": "zed/crates/dev_container/src/devcontainer_json.rs",
+            "original": "read_only",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/dev_container/src/devcontainer_json.rs",
             "original": "remoteEnv",
             "reason": "ai:serialization"
         },
@@ -76661,11 +76841,6 @@
         },
         {
             "file": "zed/crates/dev_container/src/devcontainer_json.rs",
-            "original": "source",
-            "reason": "ai:serialization"
-        },
-        {
-            "file": "zed/crates/dev_container/src/devcontainer_json.rs",
             "original": "source=/app,target=/workspaces/app,type=bind,consistency=cached",
             "reason": "ai:code_snippet"
         },
@@ -76692,11 +76867,6 @@
         {
             "file": "zed/crates/dev_container/src/devcontainer_json.rs",
             "original": "storage",
-            "reason": "ai:serialization"
-        },
-        {
-            "file": "zed/crates/dev_container/src/devcontainer_json.rs",
-            "original": "target",
             "reason": "ai:serialization"
         },
         {
@@ -76802,6 +76972,11 @@
         {
             "file": "zed/crates/dev_container/src/devcontainer_json.rs",
             "original": "{s}:{s}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/dev_container/src/devcontainer_json.rs",
+            "original": "{value}",
             "reason": "rule:format_only"
         },
         {
@@ -78226,6 +78401,11 @@
         },
         {
             "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
+            "original": "/cache",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
             "original": "/custom/bin:${PATH}",
             "reason": "ai:test_assertion"
         },
@@ -78251,12 +78431,37 @@
         },
         {
             "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
+            "original": "/hooks",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
+            "original": "/host/cache",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
+            "original": "/host/hooks",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
+            "original": "/host/metadata",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
             "original": "/initial/path:/some/other/path",
             "reason": "ai:test_assertion"
         },
         {
             "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
             "original": "/lsp-devtools_",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
+            "original": "/metadata",
             "reason": "rule:path"
         },
         {
@@ -79406,6 +79611,11 @@
         },
         {
             "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
+            "original": "cli-podman-selinux-test",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
             "original": "cli_",
             "reason": "rule:identifier"
         },
@@ -80461,6 +80671,11 @@
         },
         {
             "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
+            "original": "post-start-quoted-arguments",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
             "original": "post-start-success",
             "reason": "rule:identifier"
         },
@@ -80518,6 +80733,11 @@
             "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
             "original": "proposals",
             "reason": "ai:api_identifier"
+        },
+        {
+            "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
+            "original": "read_only",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/dev_container/src/devcontainer_manifest.rs",
@@ -82166,6 +82386,11 @@
         },
         {
             "file": "zed/crates/dev_container/src/features.rs",
+            "original": ",",
+            "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/dev_container/src/features.rs",
             "original": "/",
             "reason": "rule:punctuation"
         },
@@ -82176,8 +82401,18 @@
         },
         {
             "file": "zed/crates/dev_container/src/features.rs",
+            "original": "30",
+            "reason": "rule:numeric"
+        },
+        {
+            "file": "zed/crates/dev_container/src/features.rs",
             "original": "VERSION",
             "reason": "ai:api_identifier"
+        },
+        {
+            "file": "zed/crates/dev_container/src/features.rs",
+            "original": "apt-packages_0",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/dev_container/src/features.rs",
@@ -82206,6 +82441,11 @@
         },
         {
             "file": "zed/crates/dev_container/src/features.rs",
+            "original": "ghcr.io/rocker-org/devcontainer-features/apt-packages:1",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/dev_container/src/features.rs",
             "original": "http://",
             "reason": "rule:uri"
         },
@@ -82228,6 +82468,16 @@
             "file": "zed/crates/dev_container/src/features.rs",
             "original": "latest",
             "reason": "ai:match_arm"
+        },
+        {
+            "file": "zed/crates/dev_container/src/features.rs",
+            "original": "libsnappy-dev",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/dev_container/src/features.rs",
+            "original": "libvips-dev",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/dev_container/src/features.rs",
@@ -82271,6 +82521,11 @@
         },
         {
             "file": "zed/crates/dev_container/src/features.rs",
+            "original": "{",
+            "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/dev_container/src/features.rs",
             "original": "{dest}/{id}",
             "reason": "rule:format_only"
         },
@@ -82288,6 +82543,11 @@
             "file": "zed/crates/dev_container/src/lib.rs",
             "original": ".devcontainer/devcontainer.json",
             "reason": "ai:api_identifier"
+        },
+        {
+            "file": "zed/crates/dev_container/src/lib.rs",
+            "original": "/project",
+            "reason": "rule:path"
         },
         {
             "file": "zed/crates/dev_container/src/lib.rs",
@@ -103691,6 +103951,11 @@
         },
         {
             "file": "zed/crates/editor/src/editor_tests.rs",
+            "original": "/notes.txt",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/editor/src/editor_tests.rs",
             "original": "/project",
             "reason": "rule:path"
         },
@@ -107821,6 +108086,11 @@
         },
         {
             "file": "zed/crates/editor/src/editor_tests.rs",
+            "original": "deleted\\none\\n",
+            "reason": "rule:test_fixture"
+        },
+        {
+            "file": "zed/crates/editor/src/editor_tests.rs",
             "original": "description",
             "reason": "ai:test_assertion"
         },
@@ -108038,6 +108308,11 @@
             "file": "zed/crates/editor/src/editor_tests.rs",
             "original": "end",
             "reason": "ai:code_snippet"
+        },
+        {
+            "file": "zed/crates/editor/src/editor_tests.rs",
+            "original": "end\\n",
+            "reason": "rule:test_fixture"
         },
         {
             "file": "zed/crates/editor/src/editor_tests.rs",
@@ -110096,6 +110371,11 @@
         },
         {
             "file": "zed/crates/editor/src/editor_tests.rs",
+            "original": "one\\ntwo",
+            "reason": "rule:test_fixture"
+        },
+        {
+            "file": "zed/crates/editor/src/editor_tests.rs",
             "original": "one\\ntwo\\n",
             "reason": "rule:test_fixture"
         },
@@ -110917,6 +111197,11 @@
         {
             "file": "zed/crates/editor/src/editor_tests.rs",
             "original": "three\\n",
+            "reason": "rule:test_fixture"
+        },
+        {
+            "file": "zed/crates/editor/src/editor_tests.rs",
+            "original": "three\\nfour",
             "reason": "rule:test_fixture"
         },
         {
@@ -112598,6 +112883,11 @@
             "file": "zed/crates/editor/src/element.rs",
             "original": "a ",
             "reason": "ai:test_assertion"
+        },
+        {
+            "file": "zed/crates/editor/src/element.rs",
+            "original": "a\\n",
+            "reason": "rule:test_fixture"
         },
         {
             "file": "zed/crates/editor/src/element.rs",
@@ -118221,6 +118511,11 @@
         },
         {
             "file": "zed/crates/editor/src/jsx_tag_auto_close.rs",
+            "original": "/project",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/editor/src/jsx_tag_auto_close.rs",
             "original": "<!-- comment -->ˇ",
             "reason": "ai:code_snippet"
         },
@@ -118408,6 +118703,26 @@
             "file": "zed/crates/editor/src/jsx_tag_auto_close.rs",
             "original": ">",
             "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/editor/src/jsx_tag_auto_close.rs",
+            "original": "disabled/example.html",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/editor/src/jsx_tag_auto_close.rs",
+            "original": "enabled/example.html",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/editor/src/jsx_tag_auto_close.rs",
+            "original": "example.html",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/editor/src/jsx_tag_auto_close.rs",
+            "original": "jsx_tag_auto_close",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/editor/src/jsx_tag_auto_close.rs",
@@ -129566,6 +129881,16 @@
         },
         {
             "file": "zed/crates/file_finder/src/file_finder_tests.rs",
+            "original": "/tmp",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/file_finder/src/file_finder_tests.rs",
+            "original": "/tmp/file-finder-external.log",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/file_finder/src/file_finder_tests.rs",
             "original": "0.0.0",
             "reason": "ai:test_assertion"
         },
@@ -130241,6 +130566,11 @@
         },
         {
             "file": "zed/crates/file_finder/src/file_finder_tests.rs",
+            "original": "external.log",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/file_finder/src/file_finder_tests.rs",
             "original": "external.rs",
             "reason": "rule:path"
         },
@@ -130253,6 +130583,11 @@
             "file": "zed/crates/file_finder/src/file_finder_tests.rs",
             "original": "file",
             "reason": "ai:test_assertion"
+        },
+        {
+            "file": "zed/crates/file_finder/src/file_finder_tests.rs",
+            "original": "file-finder-external.log",
+            "reason": "rule:path"
         },
         {
             "file": "zed/crates/file_finder/src/file_finder_tests.rs",
@@ -132231,6 +132566,21 @@
         },
         {
             "file": "zed/crates/fs/src/fs_watcher.rs",
+            "original": "/repo/src",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/fs/src/fs_watcher.rs",
+            "original": "/repo/target/debug",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/fs/src/fs_watcher.rs",
+            "original": "/repo/target/debug/build/output",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/fs/src/fs_watcher.rs",
             "original": "/root",
             "reason": "rule:path"
         },
@@ -132386,6 +132736,11 @@
         },
         {
             "file": "zed/crates/fs/src/fs_watcher.rs",
+            "original": "relative/path",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/fs/src/fs_watcher.rs",
             "original": "unwatch",
             "reason": "ai:serialization"
         },
@@ -132427,6 +132782,11 @@
         {
             "file": "zed/crates/fs/src/fs_watcher.rs",
             "original": "{error:?}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/fs/src/fs_watcher.rs",
+            "original": "{path}",
             "reason": "rule:format_only"
         },
         {
@@ -136632,6 +136992,11 @@
         {
             "file": "zed/crates/git/src/repository.rs",
             "original": "GIT_TERMINAL_PROMPT",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/git/src/repository.rs",
+            "original": "GIT_TEST_ASSUME_DIFFERENT_OWNER",
             "reason": "rule:identifier"
         },
         {
@@ -142541,6 +142906,11 @@
         },
         {
             "file": "zed/crates/git_ui/src/git_panel.rs",
+            "original": "/project/missing",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/git_ui/src/git_panel.rs",
             "original": "/project/new1.txt",
             "reason": "rule:path"
         },
@@ -143237,6 +143607,11 @@
         {
             "file": "zed/crates/git_ui/src/git_panel.rs",
             "original": "file.rs",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/git_ui/src/git_panel.rs",
+            "original": "file.txt",
             "reason": "rule:path"
         },
         {
@@ -144092,6 +144467,11 @@
         {
             "file": "zed/crates/git_ui/src/git_panel.rs",
             "original": "{dir}{}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/git_ui/src/git_panel.rs",
+            "original": "{error:#}",
             "reason": "rule:format_only"
         },
         {
@@ -145666,6 +146046,21 @@
         },
         {
             "file": "zed/crates/git_ui/src/solo_diff_view.rs",
+            "original": "/project",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/git_ui/src/solo_diff_view.rs",
+            "original": "/project/.git",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/git_ui/src/solo_diff_view.rs",
+            "original": "/project/partial.rs",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/git_ui/src/solo_diff_view.rs",
             "original": "\\n",
             "reason": "rule:escape_sequence"
         },
@@ -145691,8 +146086,23 @@
         },
         {
             "file": "zed/crates/git_ui/src/solo_diff_view.rs",
+            "original": "partial.rs",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/git_ui/src/solo_diff_view.rs",
             "original": "restore",
             "reason": "ai:api_identifier"
+        },
+        {
+            "file": "zed/crates/git_ui/src/solo_diff_view.rs",
+            "original": "solo-diff-base",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/git_ui/src/solo_diff_view.rs",
+            "original": "solo-diff-base-picker",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/git_ui/src/solo_diff_view.rs",
@@ -148681,6 +149091,11 @@
         },
         {
             "file": "zed/crates/google_ai/src/google_ai.rs",
+            "original": "default_model_role",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/google_ai/src/google_ai.rs",
             "original": "embedContent",
             "reason": "ai:api_identifier"
         },
@@ -150325,6 +150740,51 @@
             "reason": "ai:api_identifier"
         },
         {
+            "file": "zed/crates/gpui/examples/example_support/image_http.rs",
+            "original": "arrow.svg",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/gpui/examples/example_support/image_http.rs",
+            "original": "colors.svg",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/gpui/examples/example_support/image_http.rs",
+            "original": "content-type",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/gpui/examples/example_support/image_http.rs",
+            "original": "https://images.example/missing",
+            "reason": "rule:uri"
+        },
+        {
+            "file": "zed/crates/gpui/examples/example_support/image_http.rs",
+            "original": "icon.png",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/gpui/examples/example_support/image_http.rs",
+            "original": "image/jpeg",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/gpui/examples/example_support/image_http.rs",
+            "original": "image/png",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/gpui/examples/example_support/image_http.rs",
+            "original": "images.example",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/gpui/examples/example_support/image_http.rs",
+            "original": "oriented.jpg",
+            "reason": "rule:path"
+        },
+        {
             "file": "zed/crates/gpui/examples/focus_visible.rs",
             "original": "app",
             "reason": "ai:api_identifier"
@@ -150512,6 +150972,11 @@
         {
             "file": "zed/crates/gpui/examples/image_gallery.rs",
             "original": "example_support/fonts.rs",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/gpui/examples/image_gallery.rs",
+            "original": "example_support/image_http.rs",
             "reason": "rule:identifier"
         },
         {
@@ -153068,6 +153533,11 @@
             "file": "zed/crates/gpui/src/app.rs",
             "original": "window_stack",
             "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/gpui/src/app.rs",
+            "original": "zed://open-after-restart",
+            "reason": "rule:uri"
         },
         {
             "file": "zed/crates/gpui/src/app.rs",
@@ -157841,6 +158311,11 @@
         },
         {
             "file": "zed/crates/gpui/src/text_system/line_wrapper.rs",
+            "original": "\\r\\n",
+            "reason": "rule:escape_sequence"
+        },
+        {
+            "file": "zed/crates/gpui/src/text_system/line_wrapper.rs",
             "original": "\\u{2026}",
             "reason": "ai:test_assertion"
         },
@@ -158311,6 +158786,11 @@
         },
         {
             "file": "zed/crates/gpui/src/text_system/line_wrapper.rs",
+            "original": "{cluster:?}, {direction:?}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/gpui/src/text_system/line_wrapper.rs",
             "original": "{prefix}aaa required! more words follow",
             "reason": "ai:test_assertion"
         },
@@ -158321,12 +158801,32 @@
         },
         {
             "file": "zed/crates/gpui/src/text_system/line_wrapper.rs",
+            "original": "{removed:?}, {direction:?}, {affix:?}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/gpui/src/text_system/line_wrapper.rs",
             "original": "{text:?}",
             "reason": "rule:format_only"
         },
         {
             "file": "zed/crates/gpui/src/text_system/line_wrapper.rs",
             "original": "{text:?}, {adjustment:?}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/gpui/src/text_system/line_wrapper.rs",
+            "original": "{text:?}, {direction:?}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/gpui/src/text_system/line_wrapper.rs",
+            "original": "{text:?}, {width}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/gpui/src/text_system/line_wrapper.rs",
+            "original": "{text:?}, {width}, {max_lines}",
             "reason": "rule:format_only"
         },
         {
@@ -158583,6 +159083,11 @@
             "file": "zed/crates/gpui/src/window.rs",
             "original": "function",
             "reason": "ai:string_comparison"
+        },
+        {
+            "file": "zed/crates/gpui/src/window.rs",
+            "original": "icons/test.svg",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/gpui/src/window.rs",
@@ -159371,6 +159876,11 @@
         },
         {
             "file": "zed/crates/gpui_apple/src/metal_atlas.rs",
+            "original": "g_replacement",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/gpui_apple/src/metal_atlas.rs",
             "original": "ios",
             "reason": "ai:api_identifier"
         },
@@ -159586,6 +160096,11 @@
         },
         {
             "file": "zed/crates/gpui_apple/src/text_system.rs",
+            "original": " ",
+            "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/gpui_apple/src/text_system.rs",
             "original": " world",
             "reason": "ai:unknown"
         },
@@ -159668,6 +160183,16 @@
             "file": "zed/crates/gpui_apple/src/text_system.rs",
             "original": "Times",
             "reason": "ai:unknown"
+        },
+        {
+            "file": "zed/crates/gpui_apple/src/text_system.rs",
+            "original": "\\t",
+            "reason": "rule:escape_sequence"
+        },
+        {
+            "file": "zed/crates/gpui_apple/src/text_system.rs",
+            "original": "\\t\\t",
+            "reason": "rule:escape_sequence"
         },
         {
             "file": "zed/crates/gpui_apple/src/text_system.rs",
@@ -164518,6 +165043,11 @@
             "file": "zed/crates/gpui_util/src/lib.rs",
             "original": "preview",
             "reason": "ai:string_comparison"
+        },
+        {
+            "file": "zed/crates/gpui_util/src/lib.rs",
+            "original": "pwsh-preview.exe",
+            "reason": "rule:path"
         },
         {
             "file": "zed/crates/gpui_util/src/lib.rs",
@@ -202531,6 +203061,11 @@
         },
         {
             "file": "zed/crates/markdown/src/markdown.rs",
+            "original": "first\\\\\\nsecond",
+            "reason": "rule:test_fixture"
+        },
+        {
+            "file": "zed/crates/markdown/src/markdown.rs",
             "original": "first\\n\\n",
             "reason": "ai:test_assertion"
         },
@@ -220896,6 +221431,11 @@
         },
         {
             "file": "zed/crates/outline_panel/src/outline_panel.rs",
+            "original": "!",
+            "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/outline_panel/src/outline_panel.rs",
             "original": "# Section A",
             "reason": "ai:test_assertion"
         },
@@ -221222,6 +221762,11 @@
         {
             "file": "zed/crates/outline_panel/src/outline_panel.rs",
             "original": "/test",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/outline_panel/src/outline_panel.rs",
+            "original": "/test/dir/a.rs",
             "reason": "rule:path"
         },
         {
@@ -221952,6 +222497,16 @@
         {
             "file": "zed/crates/outline_panel/src/outline_panel.rs",
             "original": "outline-panel",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/outline_panel/src/outline_panel.rs",
+            "original": "outline-panel-entry-icons",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/outline_panel/src/outline_panel.rs",
+            "original": "outline-panel-entry-label",
             "reason": "rule:identifier"
         },
         {
@@ -223951,6 +224506,11 @@
         },
         {
             "file": "zed/crates/path/src/rel_path.rs",
+            "original": "a.bdefghijklmnop",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/path/src/rel_path.rs",
             "original": "a/\\0b",
             "reason": "ai:test_assertion"
         },
@@ -223987,6 +224547,11 @@
         {
             "file": "zed/crates/path/src/rel_path.rs",
             "original": "a/bc",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/path/src/rel_path.rs",
+            "original": "a/cdefghijklmnop",
             "reason": "rule:identifier"
         },
         {
@@ -228216,6 +228781,11 @@
         },
         {
             "file": "zed/crates/project/src/git_store.rs",
+            "original": "/xdg",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/src/git_store.rs",
             "original": ":15}}}",
             "reason": "ai:format_spec"
         },
@@ -228458,6 +229028,11 @@
             "file": "zed/crates/project/src/git_store.rs",
             "original": "WriteIndex({})",
             "reason": "ai:match_arm"
+        },
+        {
+            "file": "zed/crates/project/src/git_store.rs",
+            "original": "XDG_CONFIG_HOME",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/project/src/git_store.rs",
@@ -229348,6 +229923,11 @@
             "file": "zed/crates/project/src/git_store.rs",
             "original": "{",
             "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/project/src/git_store.rs",
+            "original": "{err:#}",
+            "reason": "rule:format_only"
         },
         {
             "file": "zed/crates/project/src/git_store.rs",
@@ -238101,12 +238681,42 @@
         },
         {
             "file": "zed/crates/project/tests/integration/project_tests.rs",
+            "original": "/dir/new",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/project_tests.rs",
+            "original": "/dir/new/main.rs",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/project_tests.rs",
+            "original": "/dir/new/src/main.rs",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/project_tests.rs",
             "original": "/dir/new_file.rs",
             "reason": "rule:path"
         },
         {
             "file": "zed/crates/project/tests/integration/project_tests.rs",
             "original": "/dir/normal.js",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/project_tests.rs",
+            "original": "/dir/old",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/project_tests.rs",
+            "original": "/dir/old/main.rs",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/project_tests.rs",
+            "original": "/dir/old/src/main.rs",
             "reason": "rule:path"
         },
         {
@@ -238347,6 +238957,11 @@
         {
             "file": "zed/crates/project/tests/integration/project_tests.rs",
             "original": "/root/Cargo.toml",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/project_tests.rs",
+            "original": "/root/Project",
             "reason": "rule:path"
         },
         {
@@ -244311,8 +244926,23 @@
         },
         {
             "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "$",
+            "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
             "original": "/",
             "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/delete",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/deny",
+            "reason": "rule:path"
         },
         {
             "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
@@ -244371,6 +245001,31 @@
         },
         {
             "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/root/LINK",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/root/ONLY",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/root/PARENT",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/root/PARENT/project",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/root/SAFE",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
             "original": "/root/a.rs",
             "reason": "rule:path"
         },
@@ -244391,12 +245046,37 @@
         },
         {
             "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/root/link",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/root/only",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/root/parent",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/root/parent/project",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
             "original": "/root/project_a",
             "reason": "rule:path"
         },
         {
             "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
             "original": "/root/project_b",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/root/safe",
             "reason": "rule:path"
         },
         {
@@ -244412,6 +245092,11 @@
         {
             "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
             "original": "/visible",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "/y",
             "reason": "rule:path"
         },
         {
@@ -244443,6 +245128,11 @@
             "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
             "original": "c.rs",
             "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "case-test",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
@@ -244593,6 +245283,21 @@
             "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
             "original": "visible worktree",
             "reason": "ai:test_assertion"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "{letter}:",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "{message}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/project/tests/integration/trusted_worktrees.rs",
+            "original": "{}\\\\{}",
+            "reason": "rule:punctuation"
         },
         {
             "file": "zed/crates/project/tests/integration/yarn.rs",
@@ -255721,6 +256426,11 @@
         },
         {
             "file": "zed/crates/remote/src/transport/docker.rs",
+            "original": "--",
+            "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/docker.rs",
             "original": "--identifier",
             "reason": "ai:string_comparison"
         },
@@ -255826,6 +256536,11 @@
         },
         {
             "file": "zed/crates/remote/src/transport/docker.rs",
+            "original": "/custom/bin",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/docker.rs",
             "original": "/tmp/zed",
             "reason": "rule:path"
         },
@@ -255848,6 +256563,11 @@
             "file": "zed/crates/remote/src/transport/docker.rs",
             "original": "/workspace",
             "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/docker.rs",
+            "original": "1234",
+            "reason": "rule:numeric"
         },
         {
             "file": "zed/crates/remote/src/transport/docker.rs",
@@ -255976,6 +256696,11 @@
         },
         {
             "file": "zed/crates/remote/src/transport/docker.rs",
+            "original": "config.toml",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/docker.rs",
             "original": "container",
             "reason": "ai:test_assertion"
         },
@@ -255998,6 +256723,11 @@
             "file": "zed/crates/remote/src/transport/docker.rs",
             "original": "docker",
             "reason": "ai:code_snippet"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/docker.rs",
+            "original": "docker.calls",
+            "reason": "rule:path"
         },
         {
             "file": "zed/crates/remote/src/transport/docker.rs",
@@ -256041,6 +256771,16 @@
         },
         {
             "file": "zed/crates/remote/src/transport/docker.rs",
+            "original": "extension.toml",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/docker.rs",
+            "original": "extension.wasm",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/docker.rs",
             "original": "failed to run command \\\"docker\\\" \\\"exec\\\" \\\"-u\\\" \\\"user\\\"",
             "reason": "ai:test_assertion"
         },
@@ -256073,6 +256813,11 @@
             "file": "zed/crates/remote/src/transport/docker.rs",
             "original": "kill",
             "reason": "ai:code_snippet"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/docker.rs",
+            "original": "large-server.gz",
+            "reason": "rule:path"
         },
         {
             "file": "zed/crates/remote/src/transport/docker.rs",
@@ -256126,6 +256871,11 @@
         },
         {
             "file": "zed/crates/remote/src/transport/docker.rs",
+            "original": "server.gz",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/docker.rs",
             "original": "sh",
             "reason": "ai:code_snippet"
         },
@@ -256148,6 +256898,11 @@
             "file": "zed/crates/remote/src/transport/docker.rs",
             "original": "user",
             "reason": "ai:test_assertion"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/docker.rs",
+            "original": "user:group",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/remote/src/transport/docker.rs",
@@ -256191,6 +256946,11 @@
         },
         {
             "file": "zed/crates/remote/src/transport/docker.rs",
+            "original": "{error:#}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/docker.rs",
             "original": "{name}=<redacted>",
             "reason": "ai:format_spec"
         },
@@ -256198,6 +256958,11 @@
             "file": "zed/crates/remote/src/transport/docker.rs",
             "original": "{name}={value}",
             "reason": "ai:format_spec"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/docker.rs",
+            "original": "{remote_directory}/{}",
+            "reason": "rule:format_only"
         },
         {
             "file": "zed/crates/remote/src/transport/docker.rs",
@@ -256261,6 +257026,11 @@
         },
         {
             "file": "zed/crates/remote/src/transport/mock.rs",
+            "original": "--",
+            "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/mock.rs",
             "original": "-N",
             "reason": "ai:code_snippet"
         },
@@ -256308,6 +257078,11 @@
             "file": "zed/crates/remote/src/transport/mock.rs",
             "original": "mock",
             "reason": "ai:code_snippet"
+        },
+        {
+            "file": "zed/crates/remote/src/transport/mock.rs",
+            "original": "mock-remote-server",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/remote/src/transport/mock.rs",
@@ -260855,6 +261630,16 @@
             "reason": "rule:punctuation"
         },
         {
+            "file": "zed/crates/remote_server/src/tcp.rs",
+            "original": "adapter-pid",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/remote_server/src/tcp.rs",
+            "original": "{error:#}",
+            "reason": "rule:format_only"
+        },
+        {
             "file": "zed/crates/remote_server/tests/command.rs",
             "original": "",
             "reason": "rule:empty_string"
@@ -260878,6 +261663,11 @@
             "file": "zed/crates/remote_server/tests/command.rs",
             "original": "'\\\"\\n\\r\\t\\\\$()=secret\\n",
             "reason": "ai:test_assertion"
+        },
+        {
+            "file": "zed/crates/remote_server/tests/command.rs",
+            "original": "--",
+            "reason": "rule:punctuation"
         },
         {
             "file": "zed/crates/remote_server/tests/command.rs",
@@ -261006,6 +261796,11 @@
         },
         {
             "file": "zed/crates/remote_server/tests/command.rs",
+            "original": "5000",
+            "reason": "rule:numeric"
+        },
+        {
+            "file": "zed/crates/remote_server/tests/command.rs",
             "original": ":",
             "reason": "rule:punctuation"
         },
@@ -261108,6 +261903,11 @@
             "file": "zed/crates/remote_server/tests/command.rs",
             "original": "\\n{}\\n",
             "reason": "ai:format_spec"
+        },
+        {
+            "file": "zed/crates/remote_server/tests/command.rs",
+            "original": "adapter-logged",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/remote_server/tests/command.rs",
@@ -261248,6 +262048,11 @@
             "file": "zed/crates/remote_server/tests/command.rs",
             "original": "loop",
             "reason": "ai:test_assertion"
+        },
+        {
+            "file": "zed/crates/remote_server/tests/command.rs",
+            "original": "missing-adapter",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/remote_server/tests/command.rs",
@@ -261422,6 +262227,11 @@
         {
             "file": "zed/crates/remote_server/tests/command.rs",
             "original": "{program}: {:?}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/remote_server/tests/command.rs",
+            "original": "{reason}",
             "reason": "rule:format_only"
         },
         {
@@ -269121,6 +269931,16 @@
         },
         {
             "file": "zed/crates/sandbox_linux/src/broker.rs",
+            "original": "/run/nscd/socket",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/broker.rs",
+            "original": "/var/run/nscd/socket",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/broker.rs",
             "original": "Tgid:",
             "reason": "ai:string_comparison"
         },
@@ -269156,6 +269976,11 @@
         },
         {
             "file": "zed/crates/sandbox_linux/src/dns.rs",
+            "original": "ip6.arpa",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/dns.rs",
             "original": "labels",
             "reason": "ai:api_identifier"
         },
@@ -269168,6 +269993,16 @@
             "file": "zed/crates/sandbox_linux/src/dns.rs",
             "original": "zed-sandbox-dns-tcp",
             "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/dns.rs",
+            "original": "{:032x}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/dns.rs",
+            "original": "{digit}.",
+            "reason": "rule:format_only"
         },
         {
             "file": "zed/crates/sandbox_linux/src/helper.rs",
@@ -269293,6 +270128,11 @@
             "file": "zed/crates/sandbox_linux/src/policy.rs",
             "original": "",
             "reason": "rule:empty_string"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/policy.rs",
+            "original": "!(",
+            "reason": "rule:punctuation"
         },
         {
             "file": "zed/crates/sandbox_linux/src/policy.rs",
@@ -269511,6 +270351,31 @@
         },
         {
             "file": "zed/crates/sandbox_linux/src/policy.rs",
+            "original": "/project/.env.",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/policy.rs",
+            "original": "/project/.env.example.local",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/policy.rs",
+            "original": "/project/.env.example/child",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/policy.rs",
+            "original": "/project/.env.local/child",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/policy.rs",
+            "original": "/project/env.local",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/policy.rs",
             "original": "/tail",
             "reason": "rule:path"
         },
@@ -269601,6 +270466,11 @@
         },
         {
             "file": "zed/crates/sandbox_linux/src/policy.rs",
+            "original": "{path:?}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/policy.rs",
             "original": "{pattern:?}: {text:?}",
             "reason": "rule:format_only"
         },
@@ -269617,6 +270487,31 @@
         {
             "file": "zed/crates/sandbox_linux/src/policy.rs",
             "original": "{}: {path:?}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/policy/negated_suffix_tests.rs",
+            "original": "proptest-regressions",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/policy/negated_suffix_tests.rs",
+            "original": "{malformed}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/policy/negated_suffix_tests.rs",
+            "original": "{prefix}{excluded}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/policy/negated_suffix_tests.rs",
+            "original": "{prefix}{excluded}{excluded}",
+            "reason": "rule:format_only"
+        },
+        {
+            "file": "zed/crates/sandbox_linux/src/policy/negated_suffix_tests.rs",
+            "original": "{prefix}{other}",
             "reason": "rule:format_only"
         },
         {
@@ -274686,6 +275581,11 @@
         },
         {
             "file": "zed/crates/settings_content/src/agent.rs",
+            "original": "all_screens",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/settings_content/src/agent.rs",
             "original": "amazon-bedrock",
             "reason": "rule:identifier"
         },
@@ -278221,6 +279121,11 @@
         },
         {
             "file": "zed/crates/settings_json/src/settings_json.rs",
+            "original": ": {}}}}",
+            "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/settings_json/src/settings_json.rs",
             "original": "Boston",
             "reason": "ai:test_assertion"
         },
@@ -278881,6 +279786,11 @@
         },
         {
             "file": "zed/crates/settings_json/src/settings_json.rs",
+            "original": "settings_profiles",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/settings_json/src/settings_json.rs",
             "original": "simple",
             "reason": "ai:api_identifier"
         },
@@ -278898,6 +279808,11 @@
             "file": "zed/crates/settings_json/src/settings_json.rs",
             "original": "subtle",
             "reason": "ai:api_identifier"
+        },
+        {
+            "file": "zed/crates/settings_json/src/settings_json.rs",
+            "original": "tab_size",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/settings_json/src/settings_json.rs",
@@ -279066,6 +279981,11 @@
         },
         {
             "file": "zed/crates/settings_profile_selector/src/settings_profile_selector.rs",
+            "original": "",
+            "reason": "rule:empty_string"
+        },
+        {
+            "file": "zed/crates/settings_profile_selector/src/settings_profile_selector.rs",
             "original": " ",
             "reason": "rule:punctuation"
         },
@@ -279096,6 +280016,16 @@
         },
         {
             "file": "zed/crates/settings_profile_selector/src/settings_profile_selector.rs",
+            "original": "cmd-alt-p",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/settings_profile_selector/src/settings_profile_selector.rs",
+            "original": "ctrl-alt-p",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/settings_profile_selector/src/settings_profile_selector.rs",
             "original": "d",
             "reason": "ai:code_snippet"
         },
@@ -279103,6 +280033,16 @@
             "file": "zed/crates/settings_profile_selector/src/settings_profile_selector.rs",
             "original": "e",
             "reason": "ai:code_snippet"
+        },
+        {
+            "file": "zed/crates/settings_profile_selector/src/settings_profile_selector.rs",
+            "original": "keymaps/specific-overrides-macos.json",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/settings_profile_selector/src/settings_profile_selector.rs",
+            "original": "keymaps/specific-overrides.json",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/settings_profile_selector/src/settings_profile_selector.rs",
@@ -279128,6 +280068,11 @@
             "file": "zed/crates/settings_profile_selector/src/settings_profile_selector.rs",
             "original": "settings",
             "reason": "ai:api_identifier"
+        },
+        {
+            "file": "zed/crates/settings_profile_selector/src/settings_profile_selector.rs",
+            "original": "settings-profile-preview",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/settings_profile_selector/src/settings_profile_selector.rs",
@@ -288321,6 +289266,11 @@
         },
         {
             "file": "zed/crates/sqlez/src/migrations.rs",
+            "original": "migrations_from_newer_version",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/sqlez/src/migrations.rs",
             "original": "second_migration",
             "reason": "rule:identifier"
         },
@@ -288353,6 +289303,11 @@
             "file": "zed/crates/sqlez/src/migrations.rs",
             "original": "test_domain",
             "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/sqlez/src/migrations.rs",
+            "original": "{migration}",
+            "reason": "rule:format_only"
         },
         {
             "file": "zed/crates/sqlez/src/savepoint.rs",
@@ -309206,6 +310161,11 @@
         },
         {
             "file": "zed/crates/theme_selector/src/icon_theme_selector.rs",
+            "original": "compare-theme-button",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/theme_selector/src/icon_theme_selector.rs",
             "original": "docs",
             "reason": "ai:api_identifier"
         },
@@ -309273,6 +310233,16 @@
             "file": "zed/crates/theme_selector/src/theme_selector.rs",
             "original": "ThemeSelector",
             "reason": "ai:api_identifier"
+        },
+        {
+            "file": "zed/crates/theme_selector/src/theme_selector.rs",
+            "original": "compare-theme",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/theme_selector/src/theme_selector.rs",
+            "original": "compare-theme-button",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/theme_selector/src/theme_selector.rs",
@@ -318271,6 +319241,11 @@
         },
         {
             "file": "zed/crates/util/src/shell.rs",
+            "original": "/bin/pwsh-preview",
+            "reason": "rule:path"
+        },
+        {
+            "file": "zed/crates/util/src/shell.rs",
             "original": "/bin/sh",
             "reason": "rule:path"
         },
@@ -318513,6 +319488,11 @@
             "file": "zed/crates/util/src/shell.rs",
             "original": "ProgramW6432",
             "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/util/src/shell.rs",
+            "original": "PwSh-PrEvIeW.ExE",
+            "reason": "rule:path"
         },
         {
             "file": "zed/crates/util/src/shell.rs",
@@ -318823,6 +319803,11 @@
             "file": "zed/crates/util/src/shell.rs",
             "original": "preview",
             "reason": "ai:api_identifier"
+        },
+        {
+            "file": "zed/crates/util/src/shell.rs",
+            "original": "pwsh-preview",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/util/src/shell.rs",
@@ -343266,6 +344251,16 @@
         },
         {
             "file": "zed/crates/worktree/tests/integration/worktree_tests.rs",
+            "original": "commondir_checkout",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/worktree/tests/integration/worktree_tests.rs",
+            "original": "commondir_gitdir",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/worktree/tests/integration/worktree_tests.rs",
             "original": "config",
             "reason": "ai:test_assertion"
         },
@@ -344246,6 +345241,11 @@
         },
         {
             "file": "zed/crates/worktree/tests/integration/worktree_tests.rs",
+            "original": "nested/a.rs",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/worktree/tests/integration/worktree_tests.rs",
             "original": "new",
             "reason": "ai:test_assertion"
         },
@@ -344683,6 +345683,11 @@
             "file": "zed/crates/worktree/tests/integration/worktree_tests.rs",
             "original": "src/.DS_Store",
             "reason": "ai:test_assertion"
+        },
+        {
+            "file": "zed/crates/worktree/tests/integration/worktree_tests.rs",
+            "original": "src/.gitignore",
+            "reason": "rule:identifier"
         },
         {
             "file": "zed/crates/worktree/tests/integration/worktree_tests.rs",
@@ -347796,6 +348801,11 @@
         },
         {
             "file": "zed/crates/zed/src/zed.rs",
+            "original": " > ",
+            "reason": "rule:punctuation"
+        },
+        {
+            "file": "zed/crates/zed/src/zed.rs",
             "original": " there",
             "reason": "ai:test_assertion"
         },
@@ -349281,7 +350291,22 @@
         },
         {
             "file": "zed/crates/zed/src/zed.rs",
+            "original": "keymaps/default-macos.json",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/zed/src/zed.rs",
             "original": "keymaps/linux/emacs.json",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/zed/src/zed.rs",
+            "original": "keymaps/linux/jetbrains.json",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/zed/src/zed.rs",
+            "original": "keymaps/macos/jetbrains.json",
             "reason": "rule:identifier"
         },
         {
@@ -349667,6 +350692,11 @@
         {
             "file": "zed/crates/zed/src/zed.rs",
             "original": "settings_profile_selector",
+            "reason": "rule:identifier"
+        },
+        {
+            "file": "zed/crates/zed/src/zed.rs",
+            "original": "shift-escape",
             "reason": "rule:identifier"
         },
         {
