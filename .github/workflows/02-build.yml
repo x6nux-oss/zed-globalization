@@ -2722,8 +2722,19 @@ jobs:
         if: ${{ needs.versioning.outputs.run_macos == 'true' }}
         run: |
           # 构建被 runner 容量取消时 needs.*.result 仍是 success，只能查产物本身
-          ls artifacts/zed-macos/*.dmg >/dev/null 2>&1 || {
-            echo "::error::缺少 macOS DMG 产物，拒绝发布不完整的 Release"; exit 1; }
+          # 逐份校验当前语言与构建版本的三份 DMG，缺任一即失败（Homebrew Cask 需要分架构两份）
+          MISSING=""
+          for arch in universal aarch64 x86_64; do
+            f="artifacts/zed-macos/zedg-${LANG_LOWER}-macos-${arch}-${BUILD_VERSION}.dmg"
+            if [ -s "$f" ]; then
+              echo "OK: $f"
+            else
+              echo "::error::缺少 macOS ${arch} DMG: $f"
+              MISSING="$MISSING $arch"
+            fi
+          done
+          [ -z "$MISSING" ] || {
+            echo "::error::macOS 产物不完整（缺:${MISSING}），拒绝发布不完整的 Release"; exit 1; }
 
       - name: 整理文件与生成 Hash
         run: |
@@ -2739,9 +2750,9 @@ jobs:
           mv "artifacts/zed-linux-arm64/zedg-${LANG_LOWER}-linux-aarch64-${BUILD_VERSION}.tar.gz" release-dist/ || echo "No Linux ARM64 tar artifact"
           mv "artifacts/zed-linux-arm64/zedg-${LANG_LOWER}-linux-aarch64-${BUILD_VERSION}.deb" release-dist/ || echo "No Linux ARM64 deb artifact"
           mv "artifacts/zed-linux-arm64/zedg-${LANG_LOWER}-linux-aarch64-${BUILD_VERSION}.rpm" release-dist/ || echo "No Linux ARM64 rpm artifact"
-          mv "artifacts/zed-macos/zedg-${LANG_LOWER}-macos-universal-${BUILD_VERSION}.dmg" release-dist/ || echo "No macOS Universal artifact"
-          mv "artifacts/zed-macos/zedg-${LANG_LOWER}-macos-aarch64-${BUILD_VERSION}.dmg" release-dist/ || echo "No macOS aarch64 artifact"
-          mv "artifacts/zed-macos/zedg-${LANG_LOWER}-macos-x86_64-${BUILD_VERSION}.dmg" release-dist/ || echo "No macOS x86_64 artifact"
+          mv "artifacts/zed-macos/zedg-${LANG_LOWER}-macos-universal-${BUILD_VERSION}.dmg" release-dist/
+          mv "artifacts/zed-macos/zedg-${LANG_LOWER}-macos-aarch64-${BUILD_VERSION}.dmg" release-dist/
+          mv "artifacts/zed-macos/zedg-${LANG_LOWER}-macos-x86_64-${BUILD_VERSION}.dmg" release-dist/
           mv "artifacts/l10n-patch/l10n.patch" "release-dist/zedg-${LANG_LOWER}-l10n-${BUILD_VERSION}.patch" || echo "No l10n patch"
           mv "artifacts/l10n-patch/l10n-source.tar.gz" "release-dist/zedg-${LANG_LOWER}-source-${BUILD_VERSION}.tar.gz" || echo "No l10n source"
 
