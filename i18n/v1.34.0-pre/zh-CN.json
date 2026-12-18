@@ -20875,7 +20875,7 @@
         "keymaps/specific-overrides.json": "",
         "ctrl-alt-p": "",
         "preview keymap should load": "预览键位映射应能加载",
-        "External": ""
+        "External": "外部"
     },
     "zed/crates/settings_ui/src/components/font_picker.rs": {
         "Search fonts…": "搜索字体…",
