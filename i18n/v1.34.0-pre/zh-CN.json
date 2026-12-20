@@ -47115,7 +47115,7 @@
         "unexpected path for {input:?}": "",
         "not_a_url": "",
         "http://": "",
-        "expected \\\"{url}\\\" to not parse as a Git remote URL": "",
+        "expected \\\"{url}\\\" to not parse as a Git remote URL": "预期 \\\"{url}\\\" 不应被解析为 Git 远程 URL",
         "^[^/@:]+@": "",
         "https://jlannister@github.com/octocat/zed.git": "",
         "first.last@gitlab.example.com:group/repo.git": "",
