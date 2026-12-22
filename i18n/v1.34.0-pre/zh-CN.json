@@ -5725,7 +5725,7 @@
         "restricted-mode": "",
         "Restricted Mode": "受限模式",
         "Some tools are disabled. Click to review trust settings.": "部分工具已被禁用。点击查看信任设置。",
-        "custom-{index:03}": "",
+        "custom-{index:03}": "custom-{index:03}",
         "Custom {index:03}": "自定义 {index:03}",
         "custom-099": ""
     },
@@ -85307,7 +85307,7 @@
         "Regular": "常规",
         "favorite-model should have is_favorite=true": "favorite-model 的 is_favorite 应为 true",
         "regular-model should have is_favorite=false": "regular-model 的 is_favorite 应为 false",
-        "extra-{index}": "",
+        "extra-{index}": "extra-{index}",
         "Extra {index}": "额外 {index}"
     },
     "zed/crates/agent_ui/src/model_selector_popover.rs": {
