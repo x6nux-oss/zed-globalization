@@ -47167,7 +47167,7 @@
         "show": "",
         "--no-patch": "",
         "--format=%H%x00%B%x00%at%x00%ae%x00%an%x00": "",
-        "unexpected git-show output for {commit:?}: {output:?}": "",
+        "unexpected git-show output for {commit:?}: {output:?}": "提交 {commit:?} 的 git-show 输出异常:{output:?}",
         "no working directory": "",
         "--format=": "",
         "-z": "",
