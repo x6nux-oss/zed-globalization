@@ -5355,7 +5355,7 @@
         "reply": "回复",
         "end": "结束",
         "{source_session_id}-fork": "",
-        "Review this line.\\n": "",
+        "Review this line.\\n": "审查这一行。\\n",
         "non-empty prompt": "非空提示词",
         "{text}My additional instructions.": "{text}我的附加指令。"
     },
@@ -83587,7 +83587,7 @@
         "First  title": "第一个  标题",
         "First title": "第一个标题",
         "finish the earlier rename": "完成先前的重命名",
-        "Review this line.\\n": "",
+        "Review this line.\\n": "审查这一行。\\n",
         "non-empty prompt": "非空提示词",
         "Review this part of the prompt. ": "审阅提示词的这一部分。 ",
         "Line {line} of a long prompt.": "长提示词的第 {line} 行。",
